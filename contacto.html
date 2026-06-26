@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1 class="titulo">
+        Contacto
+    </h1>
+
+    <nav class="menu">
+        <ul>
+            <li><a href="index.html">🏠 Inicio</a></li>
+            <li><a href="productos.html">🛍️ Productos</a></li>
+            <li><a href="nosotros.html">💖 Nosotros</a></li>
+            <li><a href="contacto.html">📩 Contacto</a></li>
+        </ul>
+    </nav>
+
+    <script>
+        const links = document.querySelectorAll('.menu a');
+        const paginaActual = window.location.pathname.split('/').pop();
+        links.forEach(link => {
+            if (link.getAttribute('href') === paginaActual) {
+            link.classList.add('activo');
+            }
+        });
+    </script>
+
+    <h1 class="tit">
+        Dirección
+    </h1>
+
+    <div class="tarjetas2">
+        <div class="card3">
+            <div class="card4">
+                <p class="descripcion">
+                    B° Circulo 4, Manzana E, Casa 1
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <h1 class="tit">
+        Redes
+    </h1>
+
+    <h2 class="tit-redes">Encontranos en</h2>
+        <div class="contenedor-contacto">
+            <div class="contactos-wrapper">
+
+                <a class="contacto instagram" href="https://instagram.com/esquinadulce2026" target="_blank" rel="noopener noreferrer">
+                    <img src="images/instagram.png" alt="Instagram">
+                    <div class="info">
+                        <h2>INSTAGRAM</h2>
+                        <p>@esquinadulce2026</p>
+                    </div>
+                </a>
+
+                <a class="contacto whatsapp" href="https://wa.me/5493876148134" target="_blank" rel="noopener noreferrer">
+                    <img src="images/whatsapp.jpg" alt="WhatsApp">
+                    <div class="info">
+                        <h2>WHATSAPP</h2>
+                        <p>+54 9 387 614-8134</p>
+                    </div>
+                </a>
+
+                <a class="contacto gmail" href="mailto:esquinadulce@gmail.com" target="_blank" rel="noopener noreferrer">
+                    <img src="images/gmail.webp" alt="Gmail">
+                    <div class="info">
+                        <h2>GMAIL</h2>
+                        <p>esquinadulce@gmail.com</p>
+                    </div>
+                </a>
+
+                <a class="contacto facebook" href="https://www.facebook.com/esquinadulce2026" target="_blank" rel="noopener noreferrer">
+                    <img src="images/facebook.png" alt="Facebook">
+                    <div class="info">
+                        <h2>FACEBOOK</h2>
+                        <p>esquina dulce 2026</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+            <img src="images/logo.png" alt="Logo">
+            <p class="footer-nombre">La Esquina Dulce</p>
+            <p class="footer-redes">Seguinos en nuestras redes</p>
+            <div class="footer-iconos">
+            <a href="#">📘 Facebook</a>
+            <a href="#">📸 Instagram</a>
+            </div>
+        </div>
+
+        <div class="footer-columna">
+            <h4>Páginas de interés</h4>
+            <ul>
+                <li><a href="index.html">❯ Inicio</a></li>
+                <li><a href="productos.html">❯ Productos</a></li>
+                <li><a href="nosotros.html">❯ Nosotros</a></li>
+                <li><a href="contacto.html">❯ Contacto</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-columna">
+            <h4>Categorías</h4>
+                <p>✔ Dulces caseros</p>
+                <p>✔ Tortas</p>
+                <p>✔ Facturas</p>
+                <p>✔ Para eventos</p>
+        </div>
+
+    </footer>
+
+    <div class="footer-bottom">
+        <p>© 2025 La Esquina Dulce — Todos los derechos reservados</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="estilos.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1 class="titulo">
+        Nosotros
+    </h1>
+
+    <nav class="menu">
+    <ul>
+        <li><a href="index.html">🏠 Inicio</a></li>
+        <li><a href="productos.html">🛍️ Productos</a></li>
+        <li><a href="nosotros.html">💖 Nosotros</a></li>
+        <li><a href="contacto.html">📩 Contacto</a></li>
+    </ul>
+    </nav>
+
+    <script>
+    const links = document.querySelectorAll('.menu a');
+    const paginaActual = window.location.pathname.split('/').pop();
+    links.forEach(link => {
+        if (link.getAttribute('href') === paginaActual) {
+        link.classList.add('activo');
+        }
+    });
+    </script>
+
+    <h1 class="tit">
+        Sobre Nosotros
+    </h1>
+
+    <div class="tarjetas2">
+        <div class="card3">
+            <div class="card4">
+                <p class="descripcion">
+                    En La Esquina Dulce nos dedicamos a crear productos caseros con amor y dedicación. Cada dulce está hecho con ingredientes de calidad para brindarte el mejor sabor en cada bocado.
+                </p>
+            </div>
+        </div>
+        <div class="card3">
+            <div class="card4">
+                <p class="descripcion">
+                    Somos una panadería familiar dedicada a ofrecer productos frescos y de calidad todos los días. Nos apasiona la elaboración artesanal, utilizando recetas tradicionales que han pasado de generación en generación.
+                </p>
+            </div>
+        </div>
+        <div class="card3">
+            <div class="card4">
+                <p class="descripcion">
+                    Nuestro objetivo es brindar a cada cliente una experiencia única, con sabores caseros que recuerdan a lo hecho en casa. Desde facturas recién horneadas hasta dulces especiales, cada producto está preparado con dedicación, cuidado y mucho amor.
+                </p>
+            </div>
+        </div>
+        <div class="card3">
+            <div class="card4">
+                <p class="descripcion">
+                    Creemos en la importancia de los buenos momentos, y por eso trabajamos para acompañarte en cada desayuno, merienda o celebración con lo mejor de nuestro horno.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <h1 class="tit">
+        ¿Por qué elegirnos?
+    </h1>
+
+    <div class="tarjetas">
+        <div class="card">
+            <h2>🍰 Productos caseros</h2>
+        </div>
+        <div class="card">
+            <h2>💖 Precios justos</h2>
+        </div>
+        <div class="card">
+            <h2>🏅 Ingredientes de calidad</h2>
+        </div>
+        <div class="card">
+            <h2>🎉 Perfectos para eventos</h2>
+        </div>
+    </div>
+
+    <footer class="footer">
+
+        <div class="footer-logo">
+            <img src="images/logo.png" alt="Logo">
+            <p class="footer-nombre">La Esquina Dulce</p>
+            <p class="footer-redes">Seguinos en nuestras redes</p>
+            <div class="footer-iconos">
+            <a href="#">📘 Facebook</a>
+            <a href="#">📸 Instagram</a>
+            </div>
+        </div>
+
+        <div class="footer-columna">
+            <h4>Páginas de interés</h4>
+            <ul>
+                <li><a href="index.html">❯ Inicio</a></li>
+                <li><a href="productos.html">❯ Productos</a></li>
+                <li><a href="nosotros.html">❯ Nosotros</a></li>
+                <li><a href="contacto.html">❯ Contacto</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-columna">
+            <h4>Categorías</h4>
+                <p>✔ Dulces caseros</p>
+                <p>✔ Tortas</p>
+                <p>✔ Facturas</p>
+                <p>✔ Para eventos</p>
+        </div>
+
+    </footer>
+
+    <div class="footer-bottom">
+        <p>© 2025 La Esquina Dulce — Todos los derechos reservados</p>
+    </div>
+
+</body>
+</html>
